@@ -19,14 +19,14 @@
     "extends": "@oakai/eslint-config"
   },
   "dependencies": {
-    "@ai-sdk/openai": "^4.0.111",
+    "@ai-sdk/openai": "^4.0.122",
     "@oakai/core": "workspace:*",
     "@oakai/db": "workspace:*",
     "@oakai/gsuite": "workspace:*",
     "@oakai/logger": "workspace:*",
-    "ai": "^7.0.166",
-    "openai": "^7.55.0",
-    "remeda": "^2.59.0",
+    "ai": "^7.0.179",
+    "openai": "^7.62.0",
+    "remeda": "^2.62.2",
     "zod": "4.6.7"
   },
   "devDependencies": {
