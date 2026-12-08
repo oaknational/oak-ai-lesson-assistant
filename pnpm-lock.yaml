@@ -190,7 +190,7 @@ importers:
         version: 2.4.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@vercel/functions':
         specifier: ^3.12.0
-        version: 3.12.0(@aws-sdk/credential-provider-web-identity@3.972.81)(ws@8.22.0)
+        version: 3.12.0(@aws-sdk/credential-provider-web-identity@3.972.81)(ws@8.23.1)
       '@vercel/oidc':
         specifier: ^4.0.8
         version: 4.0.8
@@ -232,7 +232,7 @@ importers:
         version: 16.4.6(@babel/core@7.29.7(supports-color@8.1.1))(@opentelemetry/api@1.10.0)(@playwright/test@1.65.1)(@types/node@24.19.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       openai:
         specifier: ^7.66.0
-        version: 7.66.0(@aws-sdk/credential-provider-node@3.972.87)(@smithy/signature-v4@5.7.4)(google-auth-library@11.3.4(supports-color@8.1.1))(undici@7.30.1)(ws@8.22.0)(zod@4.6.7)
+        version: 7.66.0(@aws-sdk/credential-provider-node@3.972.87)(@smithy/signature-v4@5.7.4)(google-auth-library@11.3.4(supports-color@8.1.1))(undici@7.30.1)(ws@8.23.1)(zod@4.6.7)
       posthog-js:
         specifier: ^1.456.3
         version: 1.456.3(@types/react@19.3.3)(react@19.3.1)
@@ -431,7 +431,7 @@ importers:
         version: 1.0.21
       openai:
         specifier: ^7.66.0
-        version: 7.66.0(@aws-sdk/credential-provider-node@3.972.87)(@smithy/signature-v4@5.7.4)(google-auth-library@11.3.4(supports-color@8.1.1))(undici@7.30.1)(ws@8.22.0)(zod@4.6.7)
+        version: 7.66.0(@aws-sdk/credential-provider-node@3.972.87)(@smithy/signature-v4@5.7.4)(google-auth-library@11.3.4(supports-color@8.1.1))(undici@7.30.1)(ws@8.23.1)(zod@4.6.7)
       openapi-fetch:
         specifier: ^0.17.0
         version: 0.17.0
@@ -565,7 +565,7 @@ importers:
         version: 1.41.1
       '@vercel/functions':
         specifier: ^3.12.0
-        version: 3.12.0(@aws-sdk/credential-provider-web-identity@3.972.81)(ws@8.22.0)
+        version: 3.12.0(@aws-sdk/credential-provider-web-identity@3.972.81)(ws@8.23.1)
       '@vercel/oidc':
         specifier: ^4.0.8
         version: 4.0.8
@@ -580,7 +580,7 @@ importers:
         version: 2.0.1
       openai:
         specifier: ^7.66.0
-        version: 7.66.0(@aws-sdk/credential-provider-node@3.972.87)(@smithy/signature-v4@5.7.4)(google-auth-library@11.3.4(supports-color@8.1.1))(undici@7.30.1)(ws@8.22.0)(zod@4.6.7)
+        version: 7.66.0(@aws-sdk/credential-provider-node@3.972.87)(@smithy/signature-v4@5.7.4)(google-auth-library@11.3.4(supports-color@8.1.1))(undici@7.30.1)(ws@8.23.1)(zod@4.6.7)
       openapi-fetch:
         specifier: ^0.17.0
         version: 0.17.0
@@ -635,10 +635,10 @@ importers:
         version: 7.10.1(prisma@7.10.1(@types/node@24.19.4)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@6.0.3))(typescript@6.0.3)
       '@vercel/functions':
         specifier: ^3.12.0
-        version: 3.12.0(@aws-sdk/credential-provider-web-identity@3.972.81)(ws@8.22.0)
+        version: 3.12.0(@aws-sdk/credential-provider-web-identity@3.972.81)(ws@8.23.1)
       openai:
         specifier: ^7.66.0
-        version: 7.66.0(@aws-sdk/credential-provider-node@3.972.87)(@smithy/signature-v4@5.7.4)(google-auth-library@11.3.4(supports-color@8.1.1))(undici@7.30.1)(ws@8.22.0)(zod@4.6.7)
+        version: 7.66.0(@aws-sdk/credential-provider-node@3.972.87)(@smithy/signature-v4@5.7.4)(google-auth-library@11.3.4(supports-color@8.1.1))(undici@7.30.1)(ws@8.23.1)(zod@4.6.7)
       pg:
         specifier: ^8.23.1
         version: 8.23.1
@@ -857,7 +857,7 @@ importers:
         version: 7.0.186(zod@4.6.7)
       openai:
         specifier: ^7.66.0
-        version: 7.66.0(@aws-sdk/credential-provider-node@3.972.87)(@smithy/signature-v4@5.7.4)(google-auth-library@11.3.4(supports-color@8.1.1))(undici@7.30.1)(ws@8.22.0)(zod@4.6.7)
+        version: 7.66.0(@aws-sdk/credential-provider-node@3.972.87)(@smithy/signature-v4@5.7.4)(google-auth-library@11.3.4(supports-color@8.1.1))(undici@7.30.1)(ws@8.23.1)(zod@4.6.7)
       remeda:
         specifier: ^2.62.4
         version: 2.62.4
@@ -986,7 +986,7 @@ importers:
         version: 11.1.0
       openai:
         specifier: ^7.66.0
-        version: 7.66.0(@aws-sdk/credential-provider-node@3.972.87)(@smithy/signature-v4@5.7.4)(google-auth-library@11.3.4(supports-color@8.1.1))(undici@7.30.1)(ws@8.22.0)(zod@4.6.7)
+        version: 7.66.0(@aws-sdk/credential-provider-node@3.972.87)(@smithy/signature-v4@5.7.4)(google-auth-library@11.3.4(supports-color@8.1.1))(undici@7.30.1)(ws@8.23.1)(zod@4.6.7)
       serialize-error:
         specifier: ^13.1.0
         version: 13.1.0
@@ -12616,8 +12616,8 @@ packages:
     resolution: {integrity: sha512-yam9TAqN8sAZokECAejo9HpT2j2s39OgK8i8yxadrFBVo+iSWLfnipRVFulfAw1d2dz5vSuGmlMHYRKG4fysOA==}
     engines: {node: '>=10'}
 
-  ws@8.22.0:
-    resolution: {integrity: sha512-Ydggc987+RO0AnWtZ/7Wq9FtNvcrL1b/RO0ud9mWjUPgDrsAAwQSF51sm2hm1XofbU/4jkpGEsLFsZZxU+1DOg==}
+  ws@8.23.1:
+    resolution: {integrity: sha512-1rzWDSN0NOi3tpwgHsQExjWRoKUGtjCkJ2gZRaaRtzhYLboMytOI9pj9PU7yCgY37auqdd4OyLofZDbkeuZmPA==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -18000,12 +18000,12 @@ snapshots:
     dependencies:
       execa: 5.1.1
 
-  '@vercel/functions@3.12.0(@aws-sdk/credential-provider-web-identity@3.972.81)(ws@8.22.0)':
+  '@vercel/functions@3.12.0(@aws-sdk/credential-provider-web-identity@3.972.81)(ws@8.23.1)':
     dependencies:
       '@vercel/oidc': 5.0.0
     optionalDependencies:
       '@aws-sdk/credential-provider-web-identity': 3.972.81
-      ws: 8.22.0
+      ws: 8.23.1
 
   '@vercel/oidc@3.2.0': {}
 
@@ -21828,7 +21828,7 @@ snapshots:
       whatwg-encoding: 3.1.1
       whatwg-mimetype: 4.0.0
       whatwg-url: 14.2.0
-      ws: 8.22.0
+      ws: 8.23.1
       xml-name-validator: 5.0.0
     transitivePeerDependencies:
       - bufferutil
@@ -23015,13 +23015,13 @@ snapshots:
       is-inside-container: 1.0.0
       is-wsl: 2.2.0
 
-  openai@7.66.0(@aws-sdk/credential-provider-node@3.972.87)(@smithy/signature-v4@5.7.4)(google-auth-library@11.3.4(supports-color@8.1.1))(undici@7.30.1)(ws@8.22.0)(zod@4.6.7):
+  openai@7.66.0(@aws-sdk/credential-provider-node@3.972.87)(@smithy/signature-v4@5.7.4)(google-auth-library@11.3.4(supports-color@8.1.1))(undici@7.30.1)(ws@8.23.1)(zod@4.6.7):
     optionalDependencies:
       '@aws-sdk/credential-provider-node': 3.972.87
       '@smithy/signature-v4': 5.7.4
       google-auth-library: 11.3.4(supports-color@8.1.1)
       undici: 7.30.1
-      ws: 8.22.0
+      ws: 8.23.1
       zod: 4.6.7
 
   openapi-fetch@0.17.0:
@@ -24867,7 +24867,7 @@ snapshots:
       recast: 0.23.21
       semver: 7.8.6
       use-sync-external-store: 1.7.0(react@19.3.1)
-      ws: 8.22.0
+      ws: 8.23.1
     optionalDependencies:
       '@types/react': 19.3.3
       prettier: 3.10.1
@@ -25977,7 +25977,7 @@ snapshots:
     dependencies:
       add-filename-increment: 1.0.0
 
-  ws@8.22.0: {}
+  ws@8.23.1: {}
 
   wsl-utils@0.1.0:
     dependencies:
