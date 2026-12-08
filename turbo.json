@@ -114,7 +114,6 @@
     "COHERE_*",
     "CRON_SECRET",
     "DATABASE_*",
-    "DATABASE_URL",
     "DATADOG_*",
     "DD_*",
     "DEBUG",
