@@ -3,6 +3,7 @@ import { isToxic } from "@oakai/core/src/utils/ailaModeration/safetyResult";
 import { generateTeachingMaterialModeration } from "@oakai/teaching-materials";
 import { generateTeachingMaterialObject } from "@oakai/teaching-materials/src/documents/teachingMaterials/generateTeachingMaterialObject";
 
+import { serverSideFeatureFlag } from "../../utils/serverSideFeatureFlag";
 import {
   type GenerateTeachingMaterialParams,
   generateTeachingMaterial,
@@ -33,6 +34,13 @@ const mockGenerateTeachingMaterialModeration =
     typeof generateTeachingMaterialModeration
   >;
 const mockIsToxic = isToxic as jest.MockedFunction<typeof isToxic>;
+
+jest.mock("../../utils/serverSideFeatureFlag", () => ({
+  serverSideFeatureFlag: jest.fn(),
+}));
+const mockServerSideFeatureFlag = serverSideFeatureFlag as jest.MockedFunction<
+  typeof serverSideFeatureFlag
+>;
 
 jest.mock("@oakai/logger", () => ({
   aiLogger: jest.fn(() => ({
@@ -77,6 +85,7 @@ describe("generateTeachingMaterial", () => {
       mockModerationResult,
     );
     mockIsToxic.mockReturnValue(false); // Default to non-toxic
+    mockServerSideFeatureFlag.mockResolvedValue(false);
 
     // Reset Prisma mocks to return the expected values
     (
@@ -345,5 +354,49 @@ describe("generateTeachingMaterial", () => {
     expect(result.moderation).toEqual(mockModerationResult);
     expect(result.resourceId).toBe("mock-interaction-id");
     expect(result.rateLimit).toEqual(mockRateLimit);
+  });
+
+  describe("teaching-material-model-update feature flag", () => {
+    const params: GenerateTeachingMaterialParams = {
+      prisma: mockPrisma,
+      userId: "test-user",
+      input: {
+        documentType: "additional-glossary" as const,
+        source: "aila",
+        context: {
+          lessonPlan: {
+            title: "Test Lesson",
+            topic: "Students will learn about mock terms",
+            keyStage: "ks3",
+            subject: "english",
+          },
+        },
+      },
+      auth: mockAuth,
+      rateLimit: mockRateLimit,
+    };
+
+    it("uses the default model when the flag is off", async () => {
+      mockServerSideFeatureFlag.mockResolvedValue(false);
+
+      await generateTeachingMaterial(params);
+
+      expect(mockServerSideFeatureFlag).toHaveBeenCalledWith(
+        "teaching-material-model-update",
+      );
+      expect(mockGenerateTeachingMaterialObject).toHaveBeenCalledWith(
+        expect.objectContaining({ modelId: undefined }),
+      );
+    });
+
+    it("uses gpt-6-luna when the flag is on", async () => {
+      mockServerSideFeatureFlag.mockResolvedValue(true);
+
+      await generateTeachingMaterial(params);
+
+      expect(mockGenerateTeachingMaterialObject).toHaveBeenCalledWith(
+        expect.objectContaining({ modelId: "gpt-6-luna" }),
+      );
+    });
   });
 });
