@@ -3,7 +3,7 @@ import { type LanguageModel, Output, asSchema, generateText } from "ai";
 import type { ZodType } from "zod";
 
 export const DEFAULT_OPENAI_MODEL_ID = "gpt-4o";
-export const UPDATED_OPENAI_MODEL_ID = "gpt-6-luna";
+export const UPDATED_OPENAI_MODEL_ID = "gpt-5.4-2026-03-05";
 
 // AI SDK 4 defaulted to 0; later versions leave the provider's default of 1
 const temperature = 0;
