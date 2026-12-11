@@ -9,6 +9,7 @@ import {
   type TeachingMaterialSchemas,
   teachingMaterialsConfigMap,
 } from "@oakai/teaching-materials/src/documents/teachingMaterials/configSchema";
+import { UPDATED_OPENAI_MODEL_ID } from "@oakai/teaching-materials/src/aiProviders/openaiProvider";
 import { generateTeachingMaterialObject } from "@oakai/teaching-materials/src/documents/teachingMaterials/generateTeachingMaterialObject";
 import { materialTypesConfig } from "@oakai/teaching-materials/src/documents/teachingMaterials/materialTypes";
 import { baseQuizSchema } from "@oakai/teaching-materials/src/documents/teachingMaterials/sharedSchema";
@@ -18,9 +19,12 @@ import * as Sentry from "@sentry/nextjs";
 import { pick } from "remeda";
 
 import type { RateLimitInfo } from "../../types";
+import { serverSideFeatureFlag } from "../../utils/serverSideFeatureFlag";
 import { recordSafetyViolation } from "./safetyUtils";
 
 const log = aiLogger("teaching-materials");
+
+const MODEL_UPDATE_FLAG = "teaching-material-model-update";
 
 /**
  * Deterministically shuffles quiz options within each question while keeping question order stable
@@ -104,9 +108,13 @@ export async function generateTeachingMaterial({
     "Lesson parts  used in generation",
     JSON.stringify(lessonPartsToUse),
   );
+  const useUpdatedModel = await serverSideFeatureFlag(MODEL_UPDATE_FLAG);
+
   let result: TeachingMaterialSchemas;
   result = await generateTeachingMaterialObject({
     provider: "openai",
+    // undefined falls back to the provider's default model
+    modelId: useUpdatedModel ? UPDATED_OPENAI_MODEL_ID : undefined,
     parsedInput: {
       documentType: input.documentType,
       context: { ...input.context, lessonPlan: lesson },
