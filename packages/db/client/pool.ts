@@ -13,6 +13,7 @@ export const IDLE_TIMEOUT_MS = 10_000;
 
 // Settings in the URL override ones passed to pg, so these would replace the CA.
 const URL_SSL_PARAMS = [
+  "ssl",
   "sslmode",
   "sslrootcert",
   "sslcert",
