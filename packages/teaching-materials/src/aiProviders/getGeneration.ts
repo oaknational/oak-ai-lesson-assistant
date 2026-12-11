@@ -14,6 +14,7 @@ export const getLLMGeneration = async <T>(
     jsonMode?: boolean;
   },
   provider: ProviderKey,
+  modelId?: string,
 ) => {
   const model = providers[provider];
 
@@ -23,6 +24,7 @@ export const getLLMGeneration = async <T>(
   try {
     const validatedDocumentObject = await model.generateObject<T>({
       ...document,
+      modelId,
     });
 
     return validatedDocumentObject;
