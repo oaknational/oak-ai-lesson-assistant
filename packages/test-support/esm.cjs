@@ -9,6 +9,8 @@ const esmOnlyPackages = [
   "@portabletext/react",
   "@portabletext/toolkit",
   "zod-to-camel-case",
+  // @ai-sdk imports zod/v4/locales/en.js, which is an ES module
+  "zod",
 ];
 
 const esmTransformIgnorePatterns = [
