@@ -72,3 +72,5 @@ yarn-error.log*
 
 .serena
 docs/*
+/packages/teaching-materials/scripts/eval-model-migration/output
+/packages/teaching-materials/scripts/eval-model-migration/data
