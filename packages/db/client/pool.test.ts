@@ -1,4 +1,5 @@
 import { EventEmitter } from "node:events";
+import { Client } from "pg";
 
 import {
   CONNECTION_TIMEOUT_MS,
@@ -36,6 +37,15 @@ describe("createPoolConfig", () => {
     expect(params.has("uselibpqcompat")).toBe(false);
     expect(params.get("application_name")).toBe("aila");
   });
+
+  it.each(["ssl=true", "ssl=0"])(
+    "keeps verifying against the CA when the URL says %s",
+    (param) => {
+      const config = createPoolConfig(`${url}&${param}`, "PEM");
+
+      expect(new Client(config).ssl).toEqual({ ca: "PEM" });
+    },
+  );
 
   it("applies the limits even without a URL", () => {
     expect(createPoolConfig(undefined, "PEM")).toEqual({
