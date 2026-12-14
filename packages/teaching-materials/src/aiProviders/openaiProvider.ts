@@ -1,8 +1,9 @@
 import { openai } from "@ai-sdk/openai";
-import { Output, asSchema, generateText } from "ai";
+import { type LanguageModel, Output, asSchema, generateText } from "ai";
 import type { ZodType } from "zod";
 
-const model = openai.chat("gpt-4o");
+export const DEFAULT_OPENAI_MODEL_ID = "gpt-4o";
+export const UPDATED_OPENAI_MODEL_ID = "gpt-6-luna";
 
 // AI SDK 4 defaulted to 0; later versions leave the provider's default of 1
 const temperature = 0;
@@ -16,10 +17,12 @@ async function generateJsonModeObject({
   prompt,
   schema,
   systemMessage,
+  model,
 }: {
   prompt: string;
   schema: ZodType;
   systemMessage?: string;
+  model: LanguageModel;
 }) {
   const jsonSchema = await asSchema(schema).jsonSchema;
   const { output } = await generateText({
@@ -43,14 +46,17 @@ export const OpenAIProvider = {
     schema,
     systemMessage,
     jsonMode = false,
+    modelId = DEFAULT_OPENAI_MODEL_ID,
   }: {
     prompt: string;
     schema: ZodType<T>;
     systemMessage?: string;
     jsonMode?: boolean;
+    modelId?: string;
   }): Promise<T> {
+    const model = openai.chat(modelId);
     const output = jsonMode
-      ? await generateJsonModeObject({ prompt, schema, systemMessage })
+      ? await generateJsonModeObject({ prompt, schema, systemMessage, model })
       : (
           await generateText({
             prompt,

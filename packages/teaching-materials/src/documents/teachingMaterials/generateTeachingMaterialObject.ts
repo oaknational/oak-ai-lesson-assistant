@@ -12,8 +12,11 @@ export const generateTeachingMaterialObject = async <
 >({
   parsedInput,
   provider = "openai",
+  modelId,
 }: {
   provider?: ProviderKey;
+  /** Overrides the provider's default model */
+  modelId?: string;
   parsedInput: {
     documentType: T;
     context: ContextByMaterialType[T];
@@ -29,5 +32,6 @@ export const generateTeachingMaterialObject = async <
       schema: config.schema,
     },
     provider,
+    modelId,
   );
 };
