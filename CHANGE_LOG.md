@@ -1,3 +1,11 @@
+## [1.86.4](https://github.com/oaknational/oak-ai-lesson-assistant/compare/v1.86.3...v1.86.4) (2026-12-14)
+
+
+### Bug Fixes
+
+* repair pnpm lockfile postcss entry ([#1238](https://github.com/oaknational/oak-ai-lesson-assistant/issues/1238)) ([292e579](https://github.com/oaknational/oak-ai-lesson-assistant/commit/292e579c71583943c77784b895e05a6b4b6ddc64))
+* **test-support:** let jest load zod locale files ([#1231](https://github.com/oaknational/oak-ai-lesson-assistant/issues/1231)) ([ddca7fe](https://github.com/oaknational/oak-ai-lesson-assistant/commit/ddca7fe49a9a7b023673478255a8fd95b78be261))
+
 ## [1.86.3](https://github.com/oaknational/oak-ai-lesson-assistant/compare/v1.86.2...v1.86.3) (2026-11-18)
 
 ## [1.86.2](https://github.com/oaknational/oak-ai-lesson-assistant/compare/v1.86.1...v1.86.2) (2026-11-05)
