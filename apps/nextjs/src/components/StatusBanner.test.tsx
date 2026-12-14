@@ -42,6 +42,8 @@ const heightVar = () =>
 const mockFlag = jest.mocked(useBootstrappedFeatureFlag);
 const mockPayload = jest.mocked(useBootstrappedPayload);
 
+const NEW_TAB_SUFFIX = " (opens in a new tab)";
+
 const renderBanner = () =>
   render(
     <OakThemeProvider theme={oakDefaultTheme}>
@@ -76,7 +78,9 @@ describe("StatusBanner", () => {
     ).toBeInTheDocument();
     expect(screen.getByText(/for updates\./)).toBeInTheDocument();
 
-    const link = screen.getByRole("link", { name: "the status page" });
+    const link = screen.getByRole("link", {
+      name: `the status page${NEW_TAB_SUFFIX}`,
+    });
     expect(link).toHaveAttribute("href", "https://status.thenational.academy/");
     expect(link).toHaveAttribute("target", "_blank");
     expect(link).toHaveAttribute("rel", "noopener noreferrer");
@@ -93,7 +97,7 @@ describe("StatusBanner", () => {
     ).toBeInTheDocument();
     expect(
       screen.getByRole("link", {
-        name: DEFAULT_STATUS_BANNER_PAYLOAD.linkText,
+        name: `${DEFAULT_STATUS_BANNER_PAYLOAD.linkText}${NEW_TAB_SUFFIX}`,
       }),
     ).toHaveAttribute("href", DEFAULT_STATUS_BANNER_PAYLOAD.href);
   });
@@ -106,7 +110,7 @@ describe("StatusBanner", () => {
 
     expect(
       screen.getByRole("link", {
-        name: DEFAULT_STATUS_BANNER_PAYLOAD.linkText,
+        name: `${DEFAULT_STATUS_BANNER_PAYLOAD.linkText}${NEW_TAB_SUFFIX}`,
       }),
     ).toBeInTheDocument();
   });

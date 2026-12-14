@@ -44,13 +44,13 @@ jobs:
       - name: Install dependencies
         run: pnpm install
       - name: Inject Doppler env vars
-        uses: dopplerhq/secrets-fetch-action@451892f16195f9ac360e1a5bcbf0b5fd0e957534 # v2.0.0
+        uses: dopplerhq/secrets-fetch-action@b2b4eeeab4991d60546bcba16f46a189eda9e764 # v2.0.1
         id: doppler
         with:
           doppler-token: ${{ secrets.DOPPLER_TOKEN }}
           inject-env-vars: true
       - name: Run Chromatic
-        uses: chromaui/action@6ac4c49524e1b1358b8c593c5eea877604228268 # v18.14.2
+        uses: chromaui/action@0a7067e5ffc663a631b14db505d8a94b26e1bf2f # v18.15.3
         with:
           workingDir: apps/nextjs
           exitZeroOnChanges: true
