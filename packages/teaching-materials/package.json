@@ -23,15 +23,15 @@
     "extends": "@oakai/eslint-config"
   },
   "dependencies": {
-    "@ai-sdk/openai": "^4.0.126",
-    "@clerk/nextjs": "7.10.11",
+    "@ai-sdk/openai": "^4.0.142",
+    "@clerk/nextjs": "7.15.3",
     "@oakai/core": "workspace:*",
     "@oakai/logger": "workspace:*",
     "@oaknational/oak-curriculum-schema": "2.17.0",
-    "@sentry/nextjs": "^11.21.0",
-    "ai": "^7.0.186",
+    "@sentry/nextjs": "^11.28.0",
+    "ai": "^7.1.16",
     "dotenv-cli": "^11.1.0",
-    "openai": "^7.66.0",
+    "openai": "^7.80.0",
     "serialize-error": "^13.1.0",
     "zod": "4.6.7"
   },
