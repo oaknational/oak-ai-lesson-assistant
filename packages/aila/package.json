@@ -31,7 +31,7 @@
     "@oakai/logger": "workspace:*",
     "@oakai/rag": "workspace:*",
     "@sentry/nextjs": "^11.21.0",
-    "@vercel/oidc": "^4.0.8",
+    "@vercel/oidc": "^6.0.6",
     "american-british-english-translator": "^0.2.1",
     "cloudinary": "^2.11.0",
     "cohere-ai": "^8.3.1",
