@@ -906,8 +906,8 @@ importers:
   packages/prettier-config:
     devDependencies:
       '@trivago/prettier-plugin-sort-imports':
-        specifier: ^6.0.3
-        version: 6.0.3(prettier@3.10.1)(supports-color@8.1.1)
+        specifier: ^7.0.0
+        version: 7.0.0(prettier@3.10.1)
       prettier:
         specifier: ^3.10.1
         version: 3.10.1
@@ -916,7 +916,7 @@ importers:
         version: 3.1.0(prettier@3.10.1)
       prettier-plugin-tailwindcss:
         specifier: ^0.8.1
-        version: 0.8.1(@trivago/prettier-plugin-sort-imports@6.0.3(prettier@3.10.1)(supports-color@8.1.1))(prettier@3.10.1)
+        version: 0.8.1(@trivago/prettier-plugin-sort-imports@7.0.0(prettier@3.10.1))(prettier@3.10.1)
 
   packages/rag:
     dependencies:
@@ -5314,14 +5314,14 @@ packages:
       react: ^17.0.0 || ^18.0.0 || ^19.0.0
       react-dom: ^17.0.0 || ^18.0.0 || ^19.0.0
 
-  '@trivago/prettier-plugin-sort-imports@6.0.3':
-    resolution: {integrity: sha512-7UDc5sF67ahdvoXGjOEZbJPRuhKvCWbLKcb33kT0q2tKA1V2kaZ4j5+sPkpP4y9PPbzmmU4osfkqAE8zrATX3g==}
+  '@trivago/prettier-plugin-sort-imports@7.0.0':
+    resolution: {integrity: sha512-2VKIMHq4BdSXW8599MhXWDT4C2VL9DAwYOkWywd9sGuEpZJ/ICzZ2giP4jGuS2L9i1ztbw04+LDKkEmVYKc4nA==}
     engines: {node: '>= 20'}
     peerDependencies:
       '@vue/compiler-sfc': 3.x
-      prettier: 2.x - 3.x
+      prettier: 3.x
       prettier-plugin-ember-template-tag: '>= 2.0.0'
-      prettier-plugin-svelte: 3.x
+      prettier-plugin-svelte: 3.x || 4.x
       svelte: 4.x || 5.x
     peerDependenciesMeta:
       '@vue/compiler-sfc':
@@ -8198,6 +8198,7 @@ packages:
   glob@13.0.6:
     resolution: {integrity: sha512-Wjlyrolmm8uDpm/ogGyXZXb1Z+Ca2B8NbJwqBVg0axK9GbBeoS7yGV6vjXnYdGm6X53iehEuxxbyiKp8QmN4Vw==}
     engines: {node: 18 || 20 || >=22}
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
   glob@14.0.4:
     resolution: {integrity: sha512-mMiwNKoJZ4HAIRVJxotO6LsNRReA30gQwP9E2/p94tfLv+jygCNpKDjhhSL6OLY6LE371EZm5EAf7RpYuUqlsw==}
@@ -9391,6 +9392,7 @@ packages:
   marked-terminal@7.3.0:
     resolution: {integrity: sha512-t4rBvPsHc57uE/2nJOLmMbZCQ4tgAccAED3ngXQqW6g+TxA488JzJ+FK3lQkzBQOI1mRV/r/Kq+1ZlJ4D0owQw==}
     engines: {node: '>=16.0.0'}
+    deprecated: Contains a bug, please upgrade to 7.3.1
     peerDependencies:
       marked: '>=1 <16'
 
@@ -17507,19 +17509,15 @@ snapshots:
       react-dom: 19.3.1(react@19.3.1)
       use-sync-external-store: 1.7.0(react@19.3.1)
 
-  '@trivago/prettier-plugin-sort-imports@6.0.3(prettier@3.10.1)(supports-color@8.1.1)':
+  '@trivago/prettier-plugin-sort-imports@7.0.0(prettier@3.10.1)':
     dependencies:
       '@babel/generator': 7.29.8
       '@babel/parser': 7.29.9
-      '@babel/traverse': 7.29.10(supports-color@8.1.1)
       '@babel/types': 7.29.8
       javascript-natural-sort: 0.7.1
-      lodash-es: 4.18.1
       minimatch: 11.0.10
       parse-imports-exports: 0.2.4
       prettier: 3.10.1
-    transitivePeerDependencies:
-      - supports-color
 
   '@trpc/client@11.26.0(@trpc/server@11.26.0(next@16.4.6(@babel/core@7.29.7(supports-color@8.1.1))(@opentelemetry/api@1.10.0)(@playwright/test@1.65.1)(@types/node@24.19.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@6.0.3))(typescript@6.0.3)':
     dependencies:
@@ -23660,11 +23658,11 @@ snapshots:
     optionalDependencies:
       prettier: 3.10.1
 
-  prettier-plugin-tailwindcss@0.8.1(@trivago/prettier-plugin-sort-imports@6.0.3(prettier@3.10.1)(supports-color@8.1.1))(prettier@3.10.1):
+  prettier-plugin-tailwindcss@0.8.1(@trivago/prettier-plugin-sort-imports@7.0.0(prettier@3.10.1))(prettier@3.10.1):
     dependencies:
       prettier: 3.10.1
     optionalDependencies:
-      '@trivago/prettier-plugin-sort-imports': 6.0.3(prettier@3.10.1)(supports-color@8.1.1)
+      '@trivago/prettier-plugin-sort-imports': 7.0.0(prettier@3.10.1)
 
   prettier@3.10.1: {}
 
