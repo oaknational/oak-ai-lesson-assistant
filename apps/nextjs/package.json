@@ -91,7 +91,7 @@
     "next": "16.4.6",
     "openai": "^7.66.0",
     "posthog-js": "^1.456.3",
-    "posthog-node": "^5.67.0",
+    "posthog-node": "^6.13.2",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "react-hot-toast": "^2.4.1",
