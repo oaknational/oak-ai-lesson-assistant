@@ -87,7 +87,7 @@
     "geist": "^1.9.2",
     "gleap": "^14.0.8",
     "jest-transform-stub": "^2.0.0",
-    "motion": "^14.14.0",
+    "motion": "^15.0.3",
     "next": "16.4.6",
     "openai": "^7.66.0",
     "posthog-js": "^1.456.3",
